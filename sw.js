@@ -1,5 +1,5 @@
 /* Guarda o app no aparelho. Com internet, sempre busca a versão nova primeiro. */
-const CACHE = 'sobremesas-v2';
+const CACHE = 'sobremesas-v3';
 const BASE = ['./', 'index.html', 'app.css', 'app.js', 'dados.js', 'manifest.webmanifest', 'img/icone-192.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));

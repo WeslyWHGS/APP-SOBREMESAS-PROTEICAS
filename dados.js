@@ -50,11 +50,11 @@ const CATEGORIAS = [
 const DESTAQUE = 'creme-base';
 
 const BONUS = [
-  {nome: "Lista de Compras Essenciais", icone: "🛒"},
-  {nome: "Cardápio Doce de 30 Dias", icone: "📅"},
-  {nome: "Tabela de Substituições", icone: "🔁"},
-  {nome: "+15 Coberturas Proteicas que Endurecem", icone: "🍫"},
-  {nome: "+10 Sobremesas Proteicas para Crianças", icone: "🧒"}
+  {nome: "Lista de Compras Essenciais", icone: "🛒", pdf: "bonus/1-lista-de-compras.pdf", resumo: "Tudo o que entra nas receitas, por seção do mercado"},
+  {nome: "Cardápio Doce de 30 Dias", icone: "📅", pdf: "bonus/2-cardapio-30-dias.pdf", resumo: "Uma sobremesa diferente por dia"},
+  {nome: "Tabela de Substituições", icone: "🔁", pdf: "bonus/3-tabela-de-substituicoes.pdf", resumo: "Troque ingredientes sem perder a receita"},
+  {nome: "+15 Coberturas Proteicas que Endurecem", icone: "🍫", pdf: "bonus/4-coberturas-que-endurecem.pdf", resumo: "Casquinhas para picolés, trufas e bombons"},
+  {nome: "+10 Sobremesas Proteicas para Crianças", icone: "🧒", pdf: "bonus/5-sobremesas-para-criancas.pdf", resumo: "Porções menores e fáceis de fazer junto"}
 ];
 
 /* i = [ingrediente, gramas]  |  extra = itens que não entram na conta

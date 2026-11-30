@@ -113,7 +113,7 @@ function telaFavoritas() {
 }
 
 function telaBonus() {
-  tela.innerHTML = `<header class="barra solta"><h1>Seus bônus</h1></header><div class="miolo">${BONUS.map((b, n) => `<div class="categoria bloqueado"><div class="foto redonda"><span aria-hidden="true">${b.icone}</span></div><span><b>${b.nome}</b><small>Bônus ${n + 1} · em preparação</small></span></div>`).join('')}</div>`;
+  tela.innerHTML = `<header class="barra solta"><h1>Seus bônus</h1></header><div class="miolo"><p class="dica-bonus">Toque para abrir. Os bônus são PDFs: dá para salvar no celular ou imprimir.</p>${BONUS.map((b, n) => `<a class="bonus" href="${b.pdf}" target="_blank" rel="noopener"><img src="img/bonus-${n + 1}.webp" alt="" width="260" height="406" loading="lazy"><span><small>Bônus ${n + 1}</small><b>${b.nome}</b><em>${b.resumo}</em><i>Abrir PDF ›</i></span></a>`).join('')}</div>`;
 }
 
 /* ---------- navegação ---------- */

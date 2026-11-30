@@ -35,6 +35,15 @@ h1, h2, h3 { font-family: var(--titulo); font-weight: 600; line-height: 1.18; te
 .destaque { background: var(--caramelo); }
 .destaque small, .destaque i { color: var(--cacau); }
 .destaque small:first-child { display: block; font-weight: 700; letter-spacing: .04em; }
+.dica-bonus { font-size: .88rem; color: var(--suave); margin-bottom: 14px; }
+.bonus { display: flex; align-items: center; gap: 14px; background: #fff; border-radius: 22px; padding: 12px 14px 12px 12px; margin-bottom: 12px; box-shadow: 0 6px 18px rgba(110, 50, 20, .09); }
+.bonus img { flex: 0 0 78px; width: 78px; height: auto; filter: drop-shadow(0 6px 8px rgba(110, 50, 20, .25)); }
+.bonus span { flex: 1; min-width: 0; }
+.bonus small { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--framboesa); }
+.bonus b { display: block; font: 600 1.05rem/1.25 var(--titulo); margin-top: 2px; }
+.bonus em { display: block; font-style: normal; font-size: .82rem; color: var(--suave); margin-top: 3px; }
+.bonus i { display: inline-block; margin-top: 8px; font: 600 .85rem var(--titulo); font-style: normal; background: var(--caramelo); color: var(--cacau); border-radius: 99px; padding: 4px 12px; }
+.bonus:active { transform: scale(.98); }
 .bloqueado { opacity: .75; }
 .bloqueado:active { transform: none; }
 
